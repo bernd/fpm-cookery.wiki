@@ -163,7 +163,7 @@
       <td>exclude</td>
       <td>path list / string list</td>
       <td>rw</td>
-      <td>A list of files from the source folder that are not to be included in the final package. Useful for removing folders that other packages have already provided or by avoiding special cases in the `install` specification.</td>
+      <td>A list of files from the source folder that are not to be included in the final package. Useful for removing folders that other packages have already provided or by avoiding special cases in the `install` specification. Uses globbing against path relative to root of destination without leading slash.</td>
     </tr>
     <tr>
       <td>patches</td>
