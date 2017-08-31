@@ -12,7 +12,7 @@
 | sha1|string/hexdigest|rw|A hexdigest-formatted SHA1 hash of the source data to build the package from|
 | sha256|string|rw|A hexdigest-formatted SHA256 hash of the source data to build the package from|
 | spec|string|rw|?|
-| vendor|string|rw| |
+| vendor|string|rw|A name of the vendor/software company that has made the package|
 | version|Semver-similar version. Something like `(?\d:?(?\d+)\.(?\d+)(\.(?\d+))?)`|rw|This is the version that the package gets in the package management system|
 | pre_install|path/string|rw|An optional pre-install script, with path relative to the `recipe.rb` file. Use to run shell-scripts before installing the package.|
 | post_install|path/string|rw|An optional post-install script, with path relative to the `recipe.rb` file. Use to run shell-scripts after installing the package.|
