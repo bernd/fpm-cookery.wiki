@@ -33,6 +33,7 @@
 | omnibus_additional_paths|name list/string list|rw|DOCUMENT MEEEE|
 | chain_package|string|rw|[#30](https://github.com/bernd/fpm-cookery/pull/30)|
 | chain_recipes|string list|rw|[#30](https://github.com/bernd/fpm-cookery/pull/30)|
+|fpm_attributes|hash|rw|set arbitrary fpm attributes|
 
 ### ruby class name
 This gives the recipe name
